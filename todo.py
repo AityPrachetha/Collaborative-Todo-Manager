@@ -8,7 +8,7 @@ def show_menu():
 
 def add_task():
     task = input("Enter a new task: ")
-    tasks.append(task)
+    tasks.append(task.upper())
     print("Task added successfully!")
 
 def view_tasks():
