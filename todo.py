@@ -9,3 +9,8 @@ def show_menu():
     print("5. Exit")
 
 show_menu()
+
+def add_task():
+    task = input("Enter a new task: ")
+    tasks.append(task)
+    print("Task added successfully!")
